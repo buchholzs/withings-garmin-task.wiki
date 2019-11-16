@@ -4,7 +4,7 @@ First, start the task scheduler (sorry, German only). You see the following pict
 
 ![Task scheduler](https://github.com/buchholzs/withings-garmin-task/blob/master/Images/TaskScheduler.png?raw=true)
 
-In the folder Aufgaben, I have created the task "Withings Sync". It is scheduled to run every Sunday at 16 o'clock.
+In the folder "Aufgaben", I have created the task "Withings Sync". It is scheduled to run every Sunday at 16 o'clock.
 Here are the settings I used.
 
 
