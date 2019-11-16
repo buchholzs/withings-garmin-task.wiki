@@ -21,5 +21,5 @@ Here are the task settings I used:
 ![Verlauf](https://github.com/buchholzs/withings-garmin-task/blob/master/Images/Verlauf.png?raw=true)
 
 The task is executed on its schedule, but you can select it in the task scheduler and run it manually.
-If there are problems executing the task, look in the "Verlauf" and in the log file (sync.log).
+If there are problems executing the task, look in the tab "Verlauf" and in the log file (sync.log).
 
